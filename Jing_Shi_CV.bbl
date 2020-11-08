@@ -1,0 +1,52 @@
+\begin{thebibliography}{1}
+
+\bibitem{wang2018make}
+S.~Wang, W.~Zhao, Z.~Kou, \textbf{Jing Shi}, and C.~Xu, ``How to make a blt
+  sandwich? learning to reason towards understanding web instructional
+  videos,'' in {\em 2021 IEEE Winter Conference on Applications of Computer
+  Vision (WACV)}, IEEE, 2021.
+
+\bibitem{shi2020cubic}
+\textbf{Jing Shi}, J.~Bi, Y.~Liu, and C.~Xu, ``Cubic spline smoothing
+  compensation for irregularly sampled sequences,'' {\em arXiv preprint
+  arXiv:2010.01381}, 2020.
+
+\bibitem{liu2020learning}
+Y.~Liu, Y.~Xing, X.~Yang, X.~Wang, D.~Jin, and \textbf{Jing Shi}, ``Learning
+  continuous-time dynamics by stochastic differential networks,'' {\em arXiv
+  preprint arXiv:2006.06145}, 2020.
+
+\bibitem{shi2020benchmark}
+\textbf{Jing Shi}, N.~Xu, T.~Bui, F.~Dernoncourt, Z.~Wen, and C.~Xu, ``A
+  benchmark and baseline for language-driven image editing,'' in {\em Asian
+  Conference on Computer Vision (ACCV)}, Springer, 2020.
+
+\bibitem{zhao2019gan}
+W.~Zhao, S.~Wang, Z.~Xie, \textbf{Jing Shi}, and C.~Xu, ``Gan-em: Gan based em
+  learning framework,'' in {\em Proceedings of the 28th International Joint
+  Conference on Artificial Intelligence (IJCAI)}, pp.~4404--4411, AAAI Press,
+  2019.
+
+\bibitem{shi2019not}
+\textbf{Jing Shi}, J.~Xu, B.~Gong, and C.~Xu, ``Not all frames are equal:
+  Weakly-supervised video grounding with contextual similarity and visual
+  clustering losses,'' in {\em Proceedings of the IEEE Conference on Computer
+  Vision and Pattern Recognition (CVPR)}, pp.~10444--10452, 2019.
+
+\bibitem{tian2018audio}
+Y.~Tian, \textbf{Jing Shi}, B.~Li, Z.~Duan, and C.~Xu, ``Audio-visual event
+  localization in unconstrained videos,'' in {\em Proceedings of the European
+  Conference on Computer Vision (ECCV)}, pp.~247--263, 2018.
+
+\bibitem{he2017boundary}
+X.~He, W.~He, \textbf{Jing Shi}, and C.~Sun, ``Boundary vibration control of
+  variable length crane systems in two-dimensional space with output
+  constraints,'' {\em IEEE/ASME Transactions on Mechatronics}, vol.~22, no.~5,
+  pp.~1952--1962, 2017.
+
+\bibitem{wang2016impact}
+Y.~Wang, H.~Ke, \textbf{Jing Shi}, B.~Gao, and G.~Tian, ``Impact damage
+  detection and characterization using eddy cur-rent pulsed thermography,'' in
+  {\em IEEE Far East Forum Nondestruct Eval Test}, 2016.
+
+\end{thebibliography}
