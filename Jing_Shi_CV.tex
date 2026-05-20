@@ -26,24 +26,25 @@
 % personal data
 \name{Jing}{Shi}
 %\title{Resumé title}                               % optional, remove / comment the line if not wanted
-\address{University of Rochester}{Rochester 14623}{USA}% optional, remove / comment the line if not wanted; the "postcode city" and "country" arguments can be omitted or provided empty
+% \address{University of Rochester}{Rochester, NY}{14623}% optional, remove / comment the line if not wanted; the "postcode city" and "country" arguments can be omitted or provided empty
 \phone[mobile]{+1~(585)~766~9386}                   % optional, remove / comment the line if not wanted; the optional "type" of the phone can be "mobile" (default), "fixed" or "fax"
 % \phone[fixed]{+2~(345)~678~901}
 % \phone[fax]{+3~(456)~789~012}
-\email{j.shi@rochester.edu}                               % optional, remove / comment the line if not wanted
-\homepage{www.cs.rochester.edu/u/jshi31/}                         % optional, remove / comment the line if not wanted
+\email{jingshi0521@gmail.com}                               % optional, remove / comment the line if not wanted
+\homepage{jshi31.github.io/jingshi/}                         % optional, remove / comment the line if not wanted
+
 %\social[linkedin]{john.doe}                        % optional, remove / comment the line if not wanted
 % \social[twitter]{jdoe}                             % optional, remove / comment the line if not wanted
 % \social[github]{jdoe}                              % optional, remove / comment the line if not wanted
-% \extrainfo{additional information}                 % optional, remove / comment the line if not wanted
-\photo[64pt][0.4pt]{picture}                       % optional, remove / comment the line if not wanted; '64pt' is the height the picture must be resized to, 0.4pt is the thickness of the frame around it (put it to 0pt for no frame) and 'picture' is the name of the picture file
+\extrainfo{Updated on \today }                 % optional, remove / comment the line if not wanted
+% \photo[64pt][0.4pt]{picture}                       % optional, remove / comment the line if not wanted; '64pt' is the height the picture must be resized to, 0.4pt is the thickness of the frame around it (put it to 0pt for no frame) and 'picture' is the name of the picture file
 % \quote{Some quote}                                 % optional, remove / comment the line if not wanted
 
 % bibliography adjustements (only useful if you make citations in your resume, or print a list of publications using BibTeX)
 %   to show numerical labels in the bibliography (default is to show no labels)
 \makeatletter\renewcommand*{\bibliographyitemlabel}{\@biblabel{\arabic{enumiv}}}\makeatother
 %   to redefine the bibliography heading string ("Publications")
-%\renewcommand{\refname}{Articles}
+\renewcommand{\refname}{Publications}
 
 % bibliography with mutiple entries
 %\usepackage{multibib}
@@ -55,67 +56,46 @@
 %\begin{CJK*}{UTF8}{gbsn}                          % to typeset your resume in Chinese using CJK
 %-----       resume       ---------------------------------------------------------
 \makecvtitle
+
+\section{Current Position}
+\cventry{2022--Present}{Research Scientist}{Adobe Research}{San Jose}{}{\textbf{Research Interests}: developing and applying vision-language models for multimodal understanding, with a focus on visual content synthesis, editing, and automated evaluation.}
+
 \section{Education}
-\cventry{2017--present}{Ph.D}{University of Rochester}{Rochester}{}{Computer Science. Supervised by \textit{prof.} Chenliang Xu.}
+\cventry{2017--2022}{Ph.D.}{University of Rochester}{Rochester}{}{Computer Science. Advisor: \textit{prof.} Chenliang Xu.}
 \cventry{2013--2017}{Bachelor}{University of Electronic Science and Technology of China}{Chengdu}{ GPA:\normalsize 3.97/4.00~(92.2/100\spaceskip=1.5em) \spaceskip=0.1em  Ranking:\normalsize 1\spaceskip=1.5em /209}{\spaceskip=0.3em Automation Engineering}  % arguments 3 to 6 can be left empty
 
 \section{Work \& Research Experience}
 
-\cventry{May.2019--Sep.2019}{Adobe Research}{\hfill San Jose, CA, USA}{\newline Research Intern}{Mentor: Ning Xu}
-{\emph{Language-Driven Image Editing}: automatic image editing controlled by language.
-\begin{itemize}
-    \item Collecting new dataset of Photoshop editing request from real users with rich annotations.
-    \item Editing by mapping the language into a standard editing operation sequence.
-    \item Further learning the mapping using RL and planning based methods.
-\end{itemize}
-}
+\cventry{May.2021--Sep.2021}{Adobe Research}{\hfill San Jose, CA, USA}{\newline Research Intern}{Mentor: Ning Xu}{}
+\cventry{May.2019--Sep.2019}{Adobe Research}{\hfill San Jose, CA, USA}{\newline Research Intern}{Mentor: Ning Xu}{}
+\cventry{May.2018--Sep.2018}{Tencent AI Lab}{\hfill Shenzhen, Guangdong, China}{\newline Research Intern}{Mentor: Jia Xu, Boqing Gong}{}
 
-\cventry{May.2018--Sep.2018}{Tencent AI Lab}{\hfill Shenzhen, Guangdong, China}{\newline Research Intern}{Mentor: Jia Xu, Boqing Gong}
-{\emph{Weakly-Supervised Video Grounding}: given a language and its described video clip, localize the described entity into the video, but train without bounding box annotations.
-\begin{itemize}
-    \item Exploring contextual similarity between frame and entity; exploring visual clustering loss.
-\end{itemize}
-}
-
-\cventry{Sep.2017--present}{UR Vision Group}{\hfill Rochester, NY, USA}{\newline Research Assitant}{Advisor: \emph{prof.} Chenliang Xu}{
-\begin{itemize}
-    \item Weakly-supervised scene graph generation with graph matching.
-    \item Neural ordinary differential equation for irregularly-observed time series modeling.
-    \item Video object detection based on deep feature flow.
-\end{itemize}
-}
-
-% \cventry{Sep.2017--present}{Video Object Detection Based on Deep Feature Flow}{\newline\textit{advised by Prof. Chenliang Xu}}{}{}{Detection for each frame in a video has much redundancy computing. Deep Feature Flow employ temporal information to reduce computing and boost accuracy. My work is to find a key frame scheduling scheme applied to Deep Feature Flow.%
-% }
-
-% \cventry{Sep.2017--Oct.2017}{Audio-Visual Scene Understanding}{\newline\textit{advised by Prof. Chenliang Xu}}{}{}{We research on how audio information assist video understanding.%
-% }
-
-\cventry{Mar.2016--July.2017}{UESTC Rototics Center}{\hfill Chengdu, Sichuan, China}{\newline Research Assitant}{Advisor: \textit{prof}. Wei He}{\emph{Vibration Control Researches on Flexible System}: Modelled the hoisting crane system as a variable length cable with a payload attached to its free end and proposed boundary control law to suppress both longitudinal and lateral vibrations of the cable.%
-}
+\cventry{Sep.2017--Sep.2022}{UR Vision Group}{\hfill Rochester, NY, USA}{\newline Research Assitant}{Advisor: \emph{prof.} Chenliang Xu}{}
+\cventry{Mar.2016--July.2017}{UESTC Rototics Center}{\hfill Chengdu, Sichuan, China}{\newline Research Assitant}{Advisor: \textit{prof}. Wei He}{}
 
 % \cventry{Feb.2016--Jun.2016}{Impact Damage Detection and Characterization Using Eddy Current Pulsed Thermography}{\newline\textit{advised by Prof. Bin Gao}}{}{}{The crack of the conductor will generate more heat than its surrounding area under the eddy current pulse, such that it can be observed in thermo-image. However, the background noise in the images will overwhelms the flaws due to the uneven surface of the conductor; therefore my task is to distinct the crack out of the noise.%}
 
 %------------------------------------------------------
 % Award
 %------------------------------------------------------
-\section{Awards}
-\cvitem{2016}{Recipient of \textbf{Outstanding Graduates} of Sichuan province.}
-\cvitem{2015-2016}{Recipient of \textbf{Tanglixin Scholarship(top 0.5\%)}.}
-\cvitem{2014-2015}{Recipient of \textbf{National Scholarship(top 2\%)}.}
-\cvitem{2015}{\textbf{Meritorious winner} of American Interdisciplinary Contest In Modeling(\textbf{top 1.4\%}).}
-\cvitem{2015}{\textbf{First Prize} of China Undergraduate Mathematical Contest In Modeling.}
-\cvitem{2014}{\textbf{First Prize} of Chinese Undergraduate Mathematics Competitions. }
-\cvitem{2015}{\textbf{Second Prize} of National Undergraduate Electronic Design Contest. }
+% \section{Awards}
+% \cvitem{2021}{Recipient of \textbf{Intern Choice Award (top 3\%)} of Adobe Code Quality Jam.}
+% \cvitem{2016}{Recipient of \textbf{Outstanding Graduates} of Sichuan province.}
+% \cvitem{2015-2016}{Recipient of \textbf{Tanglixin Scholarship(top 0.5\%)}.}
+% \cvitem{2014-2015}{Recipient of \textbf{National Scholarship(top 2\%)}.}
+% \cvitem{2015}{\textbf{Meritorious winner} of American Interdisciplinary Contest In Modeling(\textbf{top 1.4\%}).}
+% \cvitem{2015}{\textbf{First Prize} of China Undergraduate Mathematical Contest In Modeling.}
+% \cvitem{2014}{\textbf{First Prize} of Chinese Undergraduate Mathematics Competitions. }
+% \cvitem{2015}{\textbf{Second Prize} of National Undergraduate Electronic Design Contest. }
 
 %---------------------------------------------
 % Skill
 %---------------------------------------------
-\section{Skills}
+% \section{Skills}
 
-\cvitem{Programming}{C/C++,Python,MATLAB,Java}
-\cvitem{Electronic}{Familiar with MCU STM32 series, Cadence}
-\cvitem{Amateur}{Chinese Handwriting Certificate \spaceskip=3em \uppercase\expandafter{\romannumeral8 }  \spaceskip=0.3em  National Pencil Sketch Certificate \uppercase\expandafter{\romannumeral8} }
+% \cvitem{Programming}{C/C++,Python,MATLAB,Java}
+% \cvitem{Electronic}{Familiar with MCU STM32 series, Cadence}
+% \cvitem{Amateur}{Chinese Handwriting Certificate \spaceskip=3em \uppercase\expandafter{\romannumeral8 }  \spaceskip=0.3em  National Pencil Sketch Certificate \uppercase\expandafter{\romannumeral8} }
 
 
 % Publications from a BibTeX file without multibib
@@ -134,7 +114,6 @@
 %\bibliographystylemisc{plain}
 %\bibliographymisc{publications}                   % 'publications' is the name of a BibTeX file
 
-\hfill Updated on \today 
 \clearpage
 
 

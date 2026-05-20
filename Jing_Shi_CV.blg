@@ -1,46 +1,48 @@
-This is BibTeX, Version 0.99d (TeX Live 2019)
-Capacity: max_strings=100000, hash_size=100000, hash_prime=85009
+This is BibTeX, Version 0.99d (TeX Live 2025)
+Capacity: max_strings=200000, hash_size=200000, hash_prime=170003
 The top-level auxiliary file: Jing_Shi_CV.aux
 The style file: ieeetr.bst
 Database file #1: publications.bib
-You've used 9 entries,
+Warning--can't use both volume and number fields in black2024vixen
+You've used 29 entries,
             1876 wiz_defined-function locations,
-            527 strings with 5585 characters,
-and the built_in function-call counts, 2711 in all, are:
-= -- 229
-> -- 150
+            621 strings with 10546 characters,
+and the built_in function-call counts, 11202 in all, are:
+= -- 995
+> -- 586
 < -- 0
-+ -- 53
-- -- 44
-* -- 205
-:= -- 395
-add.period$ -- 9
-call.type$ -- 9
-change.case$ -- 9
++ -- 205
+- -- 176
+* -- 832
+:= -- 1517
+add.period$ -- 29
+call.type$ -- 29
+change.case$ -- 29
 chr.to.int$ -- 0
-cite$ -- 9
-duplicate$ -- 145
-empty$ -- 260
-format.name$ -- 44
-if$ -- 639
+cite$ -- 30
+duplicate$ -- 586
+empty$ -- 1030
+format.name$ -- 176
+if$ -- 2678
 int.to.chr$ -- 0
-int.to.str$ -- 9
-missing$ -- 9
-newline$ -- 30
-num.names$ -- 9
-pop$ -- 51
+int.to.str$ -- 29
+missing$ -- 29
+newline$ -- 90
+num.names$ -- 29
+pop$ -- 190
 preamble$ -- 1
 purify$ -- 0
 quote$ -- 0
-skip$ -- 79
+skip$ -- 409
 stack$ -- 0
-substring$ -- 160
-swap$ -- 49
+substring$ -- 888
+swap$ -- 252
 text.length$ -- 0
 text.prefix$ -- 0
 top$ -- 0
 type$ -- 0
-warning$ -- 0
-while$ -- 21
-width$ -- 10
-write$ -- 83
+warning$ -- 1
+while$ -- 92
+width$ -- 31
+write$ -- 263
+(There was 1 warning)

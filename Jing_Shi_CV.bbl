@@ -1,52 +1,90 @@
-\begin{thebibliography}{1}
+\begin{thebibliography}{10}
+
+\bibitem{yuan2025understanding}
+J.~Yuan, H.~Li, X.~Ding, W.~Xie, Y.-J. Li, W.~Zhao, K.~Wan, J.~Shi, X.~Hu, and Z.~Liu, ``Understanding and mitigating numerical sources of nondeterminism in llm inference,'' in {\em The Thirty-ninth Annual Conference on Neural Information Processing Systems}, 2025.
+
+\bibitem{hernandez2025improving}
+J.~Hernandez, J.~Shi, S.~Jenni, V.~Ordonez, and K.~Kafle, ``Improving large vision and language models by learning from a panel of peers,'' in {\em Proceedings of the IEEE/CVF International Conference on Computer Vision}, pp.~1402--1412, 2025.
+
+\bibitem{di2025difftell}
+Z.~Di, J.~Shi, Y.~Fan, H.~Tan, A.~Black, J.~Collomosse, and Y.~Liu, ``Difftell: A high-quality dataset for describing image manipulation changes,'' in {\em Proceedings of the IEEE/CVF International Conference on Computer Vision}, pp.~24580--24590, 2025.
+
+\bibitem{wang2025av}
+K.~Wang, S.~Deng, J.~Shi, D.~Hatzinakos, and Y.~Tian, ``Av-dit: Taming image diffusion transformers for efficient joint audio and video generation,'' in {\em Proceedings of the 33rd ACM International Conference on Multimedia}, pp.~10486--10495, 2025.
+
+\bibitem{khosla-etal-2025-magnet}
+S.~Khosla, A.~Tiwari, K.~Kafle, S.~Jenni, H.~Zhao, J.~Collomosse, and J.~Shi, ``Magnet: Augmenting generative decoders with representation learning and infilling capabilities",'' in {\em Proceedings of the 63rd Annual Meeting of the Association for Computational Linguistics (Volume 1: Long Papers)}, 2025.
+
+\bibitem{nam2025visual}
+J.~Nam, S.~Son, Z.~Xu, J.~Shi, D.~Liu, F.~Liu, S.~Kim, and Y.~Zhou, ``Visual persona: Foundation model for full-body human customization,'' in {\em Proceedings of the Computer Vision and Pattern Recognition Conference}, pp.~18630--18641, 2025.
+
+\bibitem{qi2025photographer}
+D.~Qi, H.~Zhao, J.~Shi, S.~Jenni, Y.~Fan, F.~Dernoncourt, S.~Cohen, and S.~Li, ``The photographer's eye: Teaching multimodal large language models to see, and critique like photographers,'' in {\em Proceedings of the Computer Vision and Pattern Recognition Conference}, pp.~24807--24816, 2025.
+
+\bibitem{nguyen2025yo}
+T.~Nguyen, K.~K. Singh, J.~Shi, T.~Bui, Y.~J. Lee, and Y.~Li, ``Yo'chameleon: Personalized vision and language generation,'' in {\em Proceedings of the Computer Vision and Pattern Recognition Conference}, pp.~14438--14448, 2025.
+
+\bibitem{hua2025finecaption}
+H.~Hua, Q.~Liu, L.~Zhang, J.~Shi, S.~Y. Kim, Z.~Zhang, Y.~Wang, J.~Zhang, Z.~Lin, and J.~Luo, ``Finecaption: Compositional image captioning focusing on wherever you want at any granularity,'' in {\em Proceedings of the Computer Vision and Pattern Recognition Conference}, pp.~24763--24773, 2025.
+
+\bibitem{lee2025toward}
+S.~Lee, S.~Yoon, T.~Bui, J.~Shi, and S.~Yoon, ``Toward robust hyper-detailed image captioning: A multiagent approach and dual evaluation metrics for factuality and coverage,'' in {\em Forty-second International Conference on Machine Learning}, 2025.
+
+\bibitem{hua2024finematch}
+H.~Hua, J.~Shi, K.~Kafle, S.~Jenni, D.~Zhang, J.~Collomosse, S.~Cohen, and J.~Luo, ``Finematch: Aspect-based fine-grained image and text mismatch detection and correction,'' in {\em European Conference on Computer Vision}, pp.~474--491, Springer, 2024.
+
+\bibitem{ren2024customize}
+Y.~Ren, Y.~Zhou, J.~Yang, J.~Shi, D.~Liu, F.~Liu, M.~Kwon, and A.~Shrivastava, ``Customize-a-video: One-shot motion customization of text-to-video diffusion models,'' in {\em European Conference on Computer Vision}, pp.~332--349, Springer, 2024.
+
+\bibitem{shi2024instantbooth}
+J.~Shi, W.~Xiong, Z.~Lin, and H.~J. Jung, ``Instantbooth: Personalized text-to-image generation without test-time finetuning,'' in {\em Proceedings of the IEEE/CVF conference on computer vision and pattern recognition}, pp.~8543--8552, 2024.
+
+\bibitem{black2024vixen}
+A.~Black, J.~Shi, Y.~Fan, T.~Bui, and J.~Collomosse, ``Vixen: Visual text comparison network for image difference captioning,'' in {\em Proceedings of the AAAI Conference on Artificial Intelligence}, vol.~38, pp.~846--854, 2024.
+
+\bibitem{ren2024content}
+Y.~Ren, J.~Shi, Z.~Zhang, Y.~Fan, Z.~Lin, B.~He, and A.~Shrivastava, ``Content-aware image color editing with auxiliary color restoration tasks,'' in {\em Proceedings of the IEEE/CVF Winter Conference on Applications of Computer Vision}, pp.~5192--5201, 2024.
+
+\bibitem{shi2022spaceedit}
+J.~Shi, N.~Xu, H.~Zheng, A.~Smith, J.~Luo, and C.~Xu, ``Spaceedit: Learning a unified editing space for open-domain image color editing,'' in {\em Proceedings of the IEEE/CVF Conference on computer vision and pattern recognition}, pp.~19730--19739, 2022.
+
+\bibitem{shi2021simple}
+J.~Shi, Y.~Zhong, N.~Xu, Y.~Li, and C.~Xu, ``A simple baseline for weakly-supervised scene graph generation,'' in {\em Proceedings of the IEEE/CVF International Conference on Computer Vision}, pp.~16393--16402, 2021.
+
+\bibitem{zhong2021learning}
+Y.~Zhong, J.~Shi, J.~Yang, C.~Xu, and Y.~Li, ``Learning to generate scene graph from natural language supervision,'' in {\em Proceedings of the IEEE/CVF International Conference on Computer Vision}, pp.~1823--1834, 2021.
+
+\bibitem{jiang2021language}
+W.~Jiang, N.~Xu, J.~Wang, C.~Gao, J.~Shi, Z.~Lin, and S.~Liu, ``Language-guided global image editing via cross-modal cyclic mechanism,'' in {\em Proceedings of the IEEE/CVF international conference on computer vision}, pp.~2115--2124, 2021.
+
+\bibitem{shi2021learning}
+J.~Shi, N.~Xu, Y.~Xu, T.~Bui, F.~Dernoncourt, and C.~Xu, ``Learning by planning: Language-guided global image editing,'' in {\em Proceedings of the IEEE/CVF Conference on Computer Vision and Pattern Recognition}, pp.~13590--13599, 2021.
 
 \bibitem{wang2018make}
-S.~Wang, W.~Zhao, Z.~Kou, \textbf{Jing Shi}, and C.~Xu, ``How to make a blt
-  sandwich? learning to reason towards understanding web instructional
-  videos,'' in {\em 2021 IEEE Winter Conference on Applications of Computer
-  Vision (WACV)}, IEEE, 2021.
+S.~Wang, W.~Zhao, Z.~Kou, J.~Shi, and C.~Xu, ``How to make a blt sandwich? learning to reason towards understanding web instructional videos,'' in {\em 2021 IEEE Winter Conference on Applications of Computer Vision (WACV)}, IEEE, 2021.
 
 \bibitem{shi2020cubic}
-\textbf{Jing Shi}, J.~Bi, Y.~Liu, and C.~Xu, ``Cubic spline smoothing
-  compensation for irregularly sampled sequences,'' {\em arXiv preprint
-  arXiv:2010.01381}, 2020.
+J.~Shi, J.~Bi, Y.~Liu, and C.~Xu, ``Cubic spline smoothing compensation for irregularly sampled sequences,'' {\em arXiv preprint arXiv:2010.01381}, 2020.
 
 \bibitem{liu2020learning}
-Y.~Liu, Y.~Xing, X.~Yang, X.~Wang, D.~Jin, and \textbf{Jing Shi}, ``Learning
-  continuous-time dynamics by stochastic differential networks,'' {\em arXiv
-  preprint arXiv:2006.06145}, 2020.
+Y.~Liu, Y.~Xing, X.~Yang, X.~Wang, D.~Jin, and J.~Shi, ``Learning continuous-time dynamics by stochastic differential networks,'' {\em arXiv preprint arXiv:2006.06145}, 2020.
 
 \bibitem{shi2020benchmark}
-\textbf{Jing Shi}, N.~Xu, T.~Bui, F.~Dernoncourt, Z.~Wen, and C.~Xu, ``A
-  benchmark and baseline for language-driven image editing,'' in {\em Asian
-  Conference on Computer Vision (ACCV)}, Springer, 2020.
+J.~Shi, N.~Xu, T.~Bui, F.~Dernoncourt, Z.~Wen, and C.~Xu, ``A benchmark and baseline for language-driven image editing,'' in {\em Asian Conference on Computer Vision (ACCV)}, Springer, 2020.
 
 \bibitem{zhao2019gan}
-W.~Zhao, S.~Wang, Z.~Xie, \textbf{Jing Shi}, and C.~Xu, ``Gan-em: Gan based em
-  learning framework,'' in {\em Proceedings of the 28th International Joint
-  Conference on Artificial Intelligence (IJCAI)}, pp.~4404--4411, AAAI Press,
-  2019.
+W.~Zhao, S.~Wang, Z.~Xie, J.~Shi, and C.~Xu, ``Gan-em: Gan based em learning framework,'' in {\em Proceedings of the 28th International Joint Conference on Artificial Intelligence (IJCAI)}, pp.~4404--4411, AAAI Press, 2019.
 
 \bibitem{shi2019not}
-\textbf{Jing Shi}, J.~Xu, B.~Gong, and C.~Xu, ``Not all frames are equal:
-  Weakly-supervised video grounding with contextual similarity and visual
-  clustering losses,'' in {\em Proceedings of the IEEE Conference on Computer
-  Vision and Pattern Recognition (CVPR)}, pp.~10444--10452, 2019.
+J.~Shi, J.~Xu, B.~Gong, and C.~Xu, ``Not all frames are equal: Weakly-supervised video grounding with contextual similarity and visual clustering losses,'' in {\em Proceedings of the IEEE Conference on Computer Vision and Pattern Recognition (CVPR)}, pp.~10444--10452, 2019.
 
 \bibitem{tian2018audio}
-Y.~Tian, \textbf{Jing Shi}, B.~Li, Z.~Duan, and C.~Xu, ``Audio-visual event
-  localization in unconstrained videos,'' in {\em Proceedings of the European
-  Conference on Computer Vision (ECCV)}, pp.~247--263, 2018.
+Y.~Tian, J.~Shi, B.~Li, Z.~Duan, and C.~Xu, ``Audio-visual event localization in unconstrained videos,'' in {\em Proceedings of the European Conference on Computer Vision (ECCV)}, pp.~247--263, 2018.
 
 \bibitem{he2017boundary}
-X.~He, W.~He, \textbf{Jing Shi}, and C.~Sun, ``Boundary vibration control of
-  variable length crane systems in two-dimensional space with output
-  constraints,'' {\em IEEE/ASME Transactions on Mechatronics}, vol.~22, no.~5,
-  pp.~1952--1962, 2017.
+X.~He, W.~He, J.~Shi, and C.~Sun, ``Boundary vibration control of variable length crane systems in two-dimensional space with output constraints,'' {\em IEEE/ASME Transactions on Mechatronics}, vol.~22, no.~5, pp.~1952--1962, 2017.
 
 \bibitem{wang2016impact}
-Y.~Wang, H.~Ke, \textbf{Jing Shi}, B.~Gao, and G.~Tian, ``Impact damage
-  detection and characterization using eddy cur-rent pulsed thermography,'' in
-  {\em IEEE Far East Forum Nondestruct Eval Test}, 2016.
+Y.~Wang, H.~Ke, J.~Shi, B.~Gao, and G.~Tian, ``Impact damage detection and characterization using eddy cur-rent pulsed thermography,'' in {\em IEEE Far East Forum Nondestruct Eval Test}, 2016.
 
 \end{thebibliography}
